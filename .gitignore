@@ -1,0 +1,18 @@
+# Google Apps Script
+.clasp.json
+
+# Node modules (if using clasp locally)
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
